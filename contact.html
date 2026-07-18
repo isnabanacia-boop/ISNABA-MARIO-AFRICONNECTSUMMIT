@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfriConnect Summit 2026 - Contact & Inscription</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== BARRE DE NAVIGATION ==================== -->
+    <header class="navbar" id="navbar">
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="bi bi-globe-americas"></i>
+                    AfriConnect <span>Summit</span> <small>2026</small>
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Changer le thème">
+                        <i class="bi bi-moon-fill" id="themeIcon"></i>
+                    </button>
+                    <button class="hamburger" id="hamburger" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== CONTENU PRINCIPAL ==================== -->
+    <main>
+        <!-- ===== HERO INTERNE ===== -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Accueil</a>
+                    <i class="bi bi-chevron-right"></i>
+                    <span>Contact</span>
+                </div>
+                <h1 class="page-hero-title">Inscription & <span>Contact</span></h1>
+                <p class="page-hero-subtitle">Rejoignez-nous pour cette édition inoubliable</p>
+            </div>
+        </section>
+
+        <!-- ===== FORMULAIRE D'INSCRIPTION ===== -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Colonne gauche - Formulaire -->
+                    <div class="contact-form-col">
+                        <h2>Inscrivez-vous</h2>
+                        <p>Remplissez le formulaire pour participer à l'AfriConnect Summit 2026</p>
+                        
+                        <form id="contactForm" novalidate>
+                            <!-- Nom complet -->
+                            <div class="form-group">
+                                <label for="name">Nom complet</label>
+                                <input type="text" id="name" placeholder="Votre nom et prénom" required>
+                                <span class="error-message" id="nameError">Veuillez entrer votre nom complet</span>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="votre@email.com" required>
+                                <span class="error-message" id="emailError">Veuillez entrer un email valide</span>
+                            </div>
+
+                            <!-- Téléphone -->
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" placeholder="77 123 45 67" required>
+                                <span class="error-message" id="phoneError">Minimum 8 chiffres</span>
+                            </div>
+
+                            <!-- Type de participation -->
+                            <div class="form-group">
+                                <label for="participantType">Type de participation</label>
+                                <select id="participantType" required>
+                                    <option value="">Choisissez...</option>
+                                    <option value="speaker">Intervenant</option>
+                                    <option value="attendee">Participant</option>
+                                    <option value="exhibitor">Exposant</option>
+                                    <option value="sponsor">Sponsor</option>
+                                    <option value="media">Média</option>
+                                </select>
+                                <span class="error-message" id="typeError">Veuillez sélectionner un type</span>
+                            </div>
+
+                            <!-- Pays -->
+                            <div class="form-group">
+                                <label for="country">Pays</label>
+                                <select id="country" required>
+                                    <option value="">Sélectionnez votre pays</option>
+                                    <option value="Benin">Bénin</option>
+                                    <option value="Burkina Faso">Burkina Faso</option>
+                                    <option value="Burundi">Burundi</option>
+                                    <option value="Cameroun">Cameroun</option>
+                                    <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                                    <option value="Gabon">Gabon</option>
+                                    <option value="Guinée">Guinée</option>
+                                    <option value="Mali">Mali</option>
+                                    <option value="Rwanda">Rwanda</option>
+                                    <option value="Sénégal">Sénégal</option>
+                                    <option value="Togo">Togo</option>
+                                </select>
+                                <span class="error-message" id="countryError">Veuillez sélectionner votre pays</span>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-group">
+                                <label for="message">Message / Motivation</label>
+                                <textarea id="message" rows="4" placeholder="Dites-nous pourquoi vous voulez participer..." required></textarea>
+                                <span class="error-message" id="messageError">Minimum 20 caractères</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-send"></i> Envoyer
+                            </button>
+                            
+                            <div id="successMessage" class="success-message" style="display:none;">
+                                <i class="bi bi-check-circle-fill"></i>
+                                Inscription réussie ! Nous vous contacterons bientôt.
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Colonne droite - Informations -->
+                    <div class="contact-info-col">
+                        <h3>Informations</h3>
+                        <div class="info-item">
+                            <i class="bi bi-geo-alt"></i>
+                            <div>
+                                <strong>Adresse</strong>
+                                <p>Dakar, Sénégal</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-calendar-event"></i>
+                            <div>
+                                <strong>Dates</strong>
+                                <p>15 - 17 Décembre 2026</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>contact@africonnect.org</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-phone"></i>
+                            <div>
+                                <strong>Téléphone</strong>
+                                <p>+221 33 123 45 67</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FAQ ACCORDÉON CSS PUR ===== -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title fade-in">Questions <span>Fréquentes</span></h2>
+                
+                <div class="faq-list">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq1" class="faq-checkbox">
+                        <label for="faq1" class="faq-question">
+                            <span>Qui peut participer à l'AfriConnect Summit ?</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </label>
+                        <div class="faq-answer">
+                            <p>L'événement est ouvert à tous : développeurs, entrepreneurs, investisseurs, étudiants et passionnés de technologie. Que vous soyez débutant ou expert, vous trouverez votre place !</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq2" class="faq-checkbox">
+                        <label for="faq2" class="faq-question">
+                            <span>Comment puis-je m'inscrire ?</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </label>
+                        <div class="faq-answer">
+                            <p>Vous pouvez vous inscrire directement via le formulaire sur cette page. Remplissez vos informations, choisissez votre type de participation et soumettez le formulaire.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq3" class="faq-checkbox">
+                        <label for="faq3" class="faq-question">
+                            <span>Y a-t-il des frais d'inscription ?</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </label>
+                        <div class="faq-answer">
+                            <p>Les 50 premiers inscrits bénéficient d'une entrée gratuite ! Après cela, les tarifs sont de 50€ pour les étudiants et 150€ pour les professionnels.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq4" class="faq-checkbox">
+                        <label for="faq4" class="faq-question">
+                            <span>Où aura lieu l'événement ?</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </label>
+                        <div class="faq-answer">
+                            <p>L'AfriConnect Summit 2026 se tiendra au Centre International de Conférences de Dakar, au Sénégal.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq5" class="faq-checkbox">
+                        <label for="faq5" class="faq-question">
+                            <span>Puis-je intervenir comme speaker ?</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </label>
+                        <div class="faq-answer">
+                            <p>Oui ! Soumettez votre proposition de session via le formulaire d'inscription en sélectionnant "Intervenant" comme type de participation. Notre comité examinera votre candidature.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GOOGLE MAPS ===== -->
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title fade-in">Où nous <span>trouver</span></h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61750.98008568489!2d-17.4756921!3d14.7041697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec173d2f64f9fb5%3A0x3b2b8eac4af3cb31!2sDakar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2s!4v1700000000000" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Carte de localisation de l'événement à Dakar">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== PIED DE PAGE ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>AfriConnect Summit</h4>
+                    <p>L'événement tech panafricain qui connecte l'avenir de l'innovation.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="intervenants.html">Intervenants</a></li>
+                        <li><a href="contact.html">Inscription</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="bi bi-geo-alt"></i> Dakar, Sénégal</li>
+                        <li><i class="bi bi-envelope"></i> contact@africonnect.org</li>
+                        <li><i class="bi bi-phone"></i> +221 33 123 45 67</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> AfriConnect Summit. Tous droits réservés.</p>
+                <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+                    <i class="bi bi-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfriConnect Summit 2026 - Programme</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="navbar" id="navbar">
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="bi bi-globe-americas"></i>
+                    AfriConnect <span>Summit</span> <small>2026</small>
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programme.html" class="active">Programme</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                        <i class="bi bi-moon-fill" id="themeIcon"></i>
+                    </button>
+                    <button class="hamburger" id="hamburger" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== MAIN ==================== -->
+    <main>
+        <!-- ===== HERO INTERNE ===== -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Accueil</a>
+                    <i class="bi bi-chevron-right"></i>
+                    <span>Programme</span>
+                </div>
+                <h1 class="page-hero-title">Programme <span>2026</span></h1>
+                <p class="page-hero-subtitle">3 jours d'innovation, de partage et de connexions</p>
+            </div>
+        </section>
+
+        <!-- ===== SECTION ONGLETS ===== -->
+        <section class="schedule">
+            <div class="container">
+                <div class="tabs" id="tabs">
+                    <button class="tab-btn active" data-day="1">Jour 1 <small>15 Déc</small></button>
+                    <button class="tab-btn" data-day="2">Jour 2 <small>16 Déc</small></button>
+                    <button class="tab-btn" data-day="3">Jour 3 <small>17 Déc</small></button>
+                </div>
+
+                <!-- Jour 1 -->
+                <div class="tab-content active" id="day1">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Heure</th>
+                                <th>Session</th>
+                                <th>Intervenant</th>
+                                <th>Salle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00 - 10:00</td>
+                                <td>Cérémonie d'ouverture</td>
+                                <td>Dr. Amina Diallo</td>
+                                <td>Plénière A</td>
+                            </tr>
+                            <tr>
+                                <td>10:15 - 11:15</td>
+                                <td>IA au service de l'Afrique</td>
+                                <td>Kofi Mensah</td>
+                                <td>Plénière A</td>
+                            </tr>
+                            <tr>
+                                <td>11:30 - 12:30</td>
+                                <td>Fintech & Inclusion</td>
+                                <td>Marie Claire Uwimana</td>
+                                <td>Salle B</td>
+                            </tr>
+                            <tr>
+                                <td>14:00 - 15:30</td>
+                                <td>Atelier: Design Thinking</td>
+                                <td>Youssouf Ndiaye</td>
+                                <td>Salle C</td>
+                            </tr>
+                            <tr>
+                                <td>16:00 - 18:00</td>
+                                <td>Networking & Cocktail</td>
+                                <td>Tous les participants</td>
+                                <td>Espace Expo</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Jour 2 -->
+                <div class="tab-content" id="day2">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Heure</th>
+                                <th>Session</th>
+                                <th>Intervenant</th>
+                                <th>Salle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00 - 10:30</td>
+                                <td>Cybersécurité en Afrique</td>
+                                <td>Dr. Fatou Diagne</td>
+                                <td>Plénière A</td>
+                            </tr>
+                            <tr>
+                                <td>10:45 - 12:00</td>
+                                <td>Green Tech & Durabilité</td>
+                                <td>Olivier Kanga</td>
+                                <td>Salle B</td>
+                            </tr>
+                            <tr>
+                                <td>12:15 - 13:15</td>
+                                <td>Panel: Femmes dans la Tech</td>
+                                <td>Plusieurs intervenantes</td>
+                                <td>Plénière A</td>
+                            </tr>
+                            <tr>
+                                <td>14:30 - 16:00</td>
+                                <td>Atelier: Cloud Computing</td>
+                                <td>Jean-Baptiste Niyonzima</td>
+                                <td>Salle C</td>
+                            </tr>
+                            <tr>
+                                <td>16:30 - 18:00</td>
+                                <td>Pitch Session Startups</td>
+                                <td>10 startups finalistes</td>
+                                <td>Espace Expo</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Jour 3 -->
+                <div class="tab-content" id="day3">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Heure</th>
+                                <th>Session</th>
+                                <th>Intervenant</th>
+                                <th>Salle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00 - 10:30</td>
+                                <td>Data Science & Analytics</td>
+                                <td>Dr. Moussa Traoré</td>
+                                <td>Plénière A</td>
+                            </tr>
+                            <tr>
+                                <td>10:45 - 12:00</td>
+                                <td>Éducation & EdTech</td>
+                                <td>Grace Akinyi</td>
+                                <td>Salle B</td>
+                            </tr>
+                            <tr>
+                                <td>12:15 - 13:15</td>
+                                <td>Investir dans la Tech Africaine</td>
+                                <td>David Ehui</td>
+                                <td>Plénière A</td>
+                            </tr>
+                            <tr>
+                                <td>14:30 - 16:00</td>
+                                <td>Atelier: UI/UX Design</td>
+                                <td>Fatima Zahra</td>
+                                <td>Salle C</td>
+                            </tr>
+                            <tr>
+                                <td>16:30 - 18:30</td>
+                                <td>Clôture & Remise des prix</td>
+                                <td>Comité organisateur</td>
+                                <td>Plénière A</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION THÉMATIQUES ===== -->
+        <section class="themes">
+            <div class="container">
+                <h2 class="section-title fade-in">Nos <span>thématiques</span></h2>
+                <div class="themes-grid">
+                    <article class="theme-card fade-in">
+                        <i class="bi bi-cpu"></i>
+                        <h3>IA & Tech</h3>
+                        <p>Intelligence artificielle, machine learning et innovations technologiques.</p>
+                    </article>
+                    <article class="theme-card fade-in">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <h3>Business</h3>
+                        <p>Entrepreneuriat, stratégie d'entreprise et modèles économiques.</p>
+                    </article>
+                    <article class="theme-card fade-in">
+                        <i class="bi bi-palette"></i>
+                        <h3>Design</h3>
+                        <p>Design thinking, UX/UI, créativité et expérience utilisateur.</p>
+                    </article>
+                    <article class="theme-card fade-in">
+                        <i class="bi bi-bar-chart-fill"></i>
+                        <h3>Data</h3>
+                        <p>Analyse de données, big data et prise de décision.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>AfriConnect Summit</h4>
+                    <p>L'événement tech panafricain qui connecte l'avenir de l'innovation.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="intervenants.html">Intervenants</a></li>
+                        <li><a href="contact.html">Inscription</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="bi bi-geo-alt"></i> Dakar, Sénégal</li>
+                        <li><i class="bi bi-envelope"></i> contact@africonnect.org</li>
+                        <li><i class="bi bi-phone"></i> +221 33 123 45 67</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> AfriConnect Summit. Tous droits réservés.</p>
+                <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+                    <i class="bi bi-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>

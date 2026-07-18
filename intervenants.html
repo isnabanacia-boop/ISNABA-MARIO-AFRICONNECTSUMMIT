@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfriConnect Summit 2026 - Intervenants</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== BARRE DE NAVIGATION ==================== -->
+    <header class="navbar" id="navbar">
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="bi bi-globe-americas"></i>
+                    AfriConnect <span>Summit</span> <small>2026</small>
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="intervenants.html" class="active">Intervenants</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Changer le thème">
+                        <i class="bi bi-moon-fill" id="themeIcon"></i>
+                    </button>
+                    <button class="hamburger" id="hamburger" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== CONTENU PRINCIPAL ==================== -->
+    <main>
+        <!-- ===== HERO INTERNE ===== -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Accueil</a>
+                    <i class="bi bi-chevron-right"></i>
+                    <span>Intervenants</span>
+                </div>
+                <h1 class="page-hero-title">Nos <span>Intervenants</span></h1>
+                <p class="page-hero-subtitle">Des experts passionnés venus de tout le continent</p>
+            </div>
+        </section>
+
+        <!-- ===== FILTRES ===== -->
+        <section class="speakers-list">
+            <div class="container">
+                <div class="filters" id="filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="ai">IA & Tech</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                    <button class="filter-btn" data-filter="data">Data</button>
+                </div>
+
+                <!-- ===== GRILLE INTERVENANTS ===== -->
+                <div class="speakers-grid" id="speakersGrid">
+                    <!-- 1 -->
+                    <article class="speaker-card" data-category="ai">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face" alt="Dr. Amina Diallo" class="speaker-image">
+                        <h3>Dr. Amina Diallo</h3>
+                        <p class="speaker-title">CEO, Africa AI Labs</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Sénégal</p>
+                        <span class="speaker-tag">IA & Tech</span>
+                    </article>
+
+                    <!-- 2 -->
+                    <article class="speaker-card" data-category="business">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face" alt="Kofi Mensah" class="speaker-image">
+                        <h3>Kofi Mensah</h3>
+                        <p class="speaker-title">CTO, PayAfric</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Ghana</p>
+                        <span class="speaker-tag">Business</span>
+                    </article>
+
+                    <!-- 3 -->
+                    <article class="speaker-card" data-category="design">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop&crop=face" alt="Marie Claire Uwimana" class="speaker-image">
+                        <h3>Marie Claire Uwimana</h3>
+                        <p class="speaker-title">Directrice, Innovatech Rwanda</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Rwanda</p>
+                        <span class="speaker-tag">Design</span>
+                    </article>
+
+                    <!-- 4 -->
+                    <article class="speaker-card" data-category="business">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Youssouf Ndiaye" class="speaker-image">
+                        <h3>Youssouf Ndiaye</h3>
+                        <p class="speaker-title">Investisseur Tech</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Côte d'Ivoire</p>
+                        <span class="speaker-tag">Business</span>
+                    </article>
+
+                    <!-- 5 -->
+                    <article class="speaker-card" data-category="data">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face" alt="Dr. Fatou Diagne" class="speaker-image">
+                        <h3>Dr. Fatou Diagne</h3>
+                        <p class="speaker-title">Data Scientist</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Sénégal</p>
+                        <span class="speaker-tag">Data</span>
+                    </article>
+
+                    <!-- 6 -->
+                    <article class="speaker-card" data-category="ai">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face" alt="Olivier Kanga" class="speaker-image">
+                        <h3>Olivier Kanga</h3>
+                        <p class="speaker-title">AI Researcher</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Cameroun</p>
+                        <span class="speaker-tag">IA & Tech</span>
+                    </article>
+
+                    <!-- 7 -->
+                    <article class="speaker-card" data-category="design">
+                        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=400&fit=crop&crop=face" alt="Grace Akinyi" class="speaker-image">
+                        <h3>Grace Akinyi</h3>
+                        <p class="speaker-title">UI/UX Designer</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Kenya</p>
+                        <span class="speaker-tag">Design</span>
+                    </article>
+
+                    <!-- 8 -->
+                    <article class="speaker-card" data-category="data">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&crop=face" alt="Jean-Baptiste Niyonzima" class="speaker-image">
+                        <h3>Jean-Baptiste Niyonzima</h3>
+                        <p class="speaker-title">Data Engineer</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Burundi</p>
+                        <span class="speaker-tag">Data</span>
+                    </article>
+
+                    <!-- 9 -->
+                    <article class="speaker-card" data-category="business">
+                        <img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=400&h=400&fit=crop&crop=face" alt="David Ehui" class="speaker-image">
+                        <h3>David Ehui</h3>
+                        <p class="speaker-title">Investisseur VC</p>
+                        <p class="speaker-country"><i class="bi bi-geo-alt-fill"></i> Côte d'Ivoire</p>
+                        <span class="speaker-tag">Business</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== PIED DE PAGE ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>AfriConnect Summit</h4>
+                    <p>L'événement tech panafricain qui connecte l'avenir de l'innovation.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="intervenants.html">Intervenants</a></li>
+                        <li><a href="contact.html">Inscription</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="bi bi-geo-alt"></i> Dakar, Sénégal</li>
+                        <li><i class="bi bi-envelope"></i> contact@africonnect.org</li>
+                        <li><i class="bi bi-phone"></i> +221 33 123 45 67</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> AfriConnect Summit. Tous droits réservés.</p>
+                <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+                    <i class="bi bi-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
