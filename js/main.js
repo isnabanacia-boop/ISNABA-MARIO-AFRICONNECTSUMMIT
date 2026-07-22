@@ -1,3 +1,4 @@
+// Fonctionnalités JavaScript - AfriConnect Summit 2026
 /**
  * ============================================
  * MAIN.JS - AfriConnect Summit 2026
